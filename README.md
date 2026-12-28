@@ -1,0 +1,2 @@
+# Termux_GUI_Operating_App
+为初学Termux的新手或者面临大量重复操作的用户开发的简易图形化操作界面
